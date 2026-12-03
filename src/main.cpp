@@ -27,6 +27,8 @@
 #include "controllers/GameController.h"
 #include "managers/GameManager.h"
 
+#include "algorithms/GraphAlgorithms.h"
+
 using namespace std;
 
 
@@ -145,7 +147,7 @@ void testProvinceAssignment(const Province& province) {
 
 
 
-void runCopyTests(const vector<Province>& provinces) {
+void runCopyTests(const vector<Province>& provinces,const Graph &g) {
 
     if (provinces.empty()) {
         return;
@@ -153,6 +155,7 @@ void runCopyTests(const vector<Province>& provinces) {
 
     testProvinceCopy(provinces[0]);
     testProvinceAssignment(provinces[0]);
+    cout << isConnected(g)<<"<-------------"<<endl;
 }
 
 
@@ -167,6 +170,8 @@ static void loadGameData(array<Country, 15>& countries,vector<Province>& provinc
     GraphLoader::loadGraph(graph, provinces, "data/conexiones.txt");
 
     initializeTestData(countries, provinces);
+
+    runCopyTests(provinces,graph);
 }
 
 

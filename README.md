@@ -14,8 +14,7 @@ Autor: Héctor Manuel Araiza Orozco
 
 | Para... | Necesitas |
 |---|---|
-| Compilar y correr el **benchmark** | `g++` con soporte de C++17 y `make`. **No** necesita raylib. |
-| Compilar y jugar el **juego** | Lo anterior, más [raylib](https://github.com/raysan5/raylib) 5.x |
+| Compilar y jugar el **juego** | g++` con soporte de C++17 y `make`., más [raylib](https://github.com/raysan5/raylib) 5.x |
 
 Instalar raylib:
 
@@ -93,7 +92,6 @@ include/    encabezados (.h) con guardas de inclusión, una clase por archivo
 src/        implementaciones (.cpp) por clase, organizadas por módulo
 data/       archivos de entrada del mapa
 assets/     mapa en SVG
-third_party/raylib_shim/   tipos mínimos de raylib para compilar el benchmark sin raylib
 tools/      scripts auxiliares para generar los datos del mapa
 Makefile    make | make run | make bench | make clean
 ```
