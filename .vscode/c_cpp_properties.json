@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+            "name": "Win32-Raylib",
+            "includePath": [
+                "${workspaceFolder}/include",
+                "C:/msys64/ucrt64/include"
+            ],
+            "defines": ["_DEBUG", "PLATFORM_DESKTOP"],
+            "compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}

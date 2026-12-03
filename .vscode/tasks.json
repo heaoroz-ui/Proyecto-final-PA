@@ -1,0 +1,44 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar Europa 1914",
+            "type": "process",
+            "command": "C:\\msys64\\usr\\bin\\bash.exe",
+            "args": ["-lc", "make"],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": { "MSYSTEM": "UCRT64", "CHERE_INVOKING": "1" }
+            },
+            "problemMatcher": ["$gcc"],
+            "group": { "kind": "build", "isDefault": true }
+        },
+        {
+            "label": "Ejecutar Europa 1914",
+            "type": "process",
+            "command": "${workspaceFolder}\\build\\Europa1914.exe",
+            "dependsOn": "Compilar Europa 1914",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": { "PATH": "C:\\msys64\\ucrt64\\bin;${env:PATH}" }
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Python: extraer mapa (nucleos, paises, provincias)",
+            "type": "process",
+            "command": "python",
+            "args": ["${workspaceFolder}\\tools\\mapas\\extraerMapa.py"],
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": []
+        },
+        {
+            "label": "Python: extraer geometria",
+            "type": "process",
+            "command": "python",
+            "args": ["${workspaceFolder}\\tools\\mapas\\ExtraerGeo.py"],
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": []
+        }
+    ]
+}

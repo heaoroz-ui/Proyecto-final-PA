@@ -1,0 +1,15 @@
+Espana #56add9
+Francia #d9b556
+ReinoUnido #5671d9
+Portugal #2ac23e
+Belgica #a92bc1
+Suiza #d95668
+Italia #d98d56
+Serbia #82e603
+Bulgaria #b04e03
+Grecia #f4b6fe
+Otomano #fc1818
+Alemania #767676
+Escandinavia #77d3c3
+AustroHungria #5d4de0
+Rusia #0000ff
